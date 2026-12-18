@@ -1,5 +1,6 @@
-class footBar extends HTMLElement{connectedCallback(){
-  this.innerHTML=`
+class footBar extends HTMLElement {
+  connectedCallback() {
+    this.innerHTML = `
   <div class="containerBottom">
     <div class="footer-inner">
 
@@ -67,6 +68,7 @@ class footBar extends HTMLElement{connectedCallback(){
       <a id="cihgtcc" href="#">a</a>
       <a id="cihgpcc" href="#">a</a>
       <a id="cihgbcc" href="#">a</a>
+      <a id="cihgscc" href="#">a</a>
       <a id="biltbcc" href="#">a</a>
       <a id="biltocc" href="#">a</a>
       <a id="biltpcc" href="#">a</a>
@@ -78,51 +80,52 @@ class footBar extends HTMLElement{connectedCallback(){
       <a id="ciaagcc" href="#">a</a>
       <a id="ciaaecc" href="#">a</a>
   </div>
-    `}}
-    
-customElements.define("foot-bar",footBar);
+    `;
+  }
+}
 
-document.getElementById("amexgcc").href=amexgccv;
-document.getElementById("amexbpcc").href=amexbpccv;
-document.getElementById("amexdelbcc").href=amexdelbccv;
-document.getElementById("amexdelgcc").href=amexdelgccv;
-document.getElementById("amexdelpcc").href=amexdelpccv;
-document.getElementById("amexdelrcc").href=amexdelrccv;
-document.getElementById("amexdelbgcc").href=amexdelbgccv;
-document.getElementById("amexdelbpcc").href=amexdelbpccv;
-document.getElementById("amexdelbrcc").href=amexdelbrccv;
-document.getElementById("amexhilhcc").href=amexhilhccv;
-document.getElementById("amexhilscc").href=amexhilsccv;
-document.getElementById("amexhilacc").href=amexhilaccv;
-document.getElementById("amexhilbcc").href=amexhilbccv;
-document.getElementById("amexmarbecc").href=amexmarbeccv;
-document.getElementById("amexmarbrcc").href=amexmarbrccv;
-document.getElementById("amexmarbucc").href=amexmarbuccv;
-document.getElementById("cmarbucc").href=cmarbuccv;
-document.getElementById("cmarblcc").href=cmarblccv;
-document.getElementById("cmarbncc").href=cmarbnccv;
-document.getElementById("cmarrccc").href=cmarrcccv;
-document.getElementById("cspcc").href=cspccv;
-document.getElementById("cfucc").href=cfucc;
-document.getElementById("cipcc").href=cipcc;
-document.getElementById("cungcc").href=cungcc;
-document.getElementById("cunecc").href=cunecc;
-document.getElementById("cunbcc").href=cunbcc;
-document.getElementById("cunqcc").href=cunqcc;
-document.getElementById("cunccc").href=cunccc;
-document.getElementById("cuncbcc").href=cuncbcc;
-document.getElementById("cihgtcc").href=cihgtcc;
-document.getElementById("cihgpcc").href=cihgpcc;
-document.getElementById("cihgbcc").href=cihgbcc;
-document.getElementById("chyahcc").href=chyahcc;
-document.getElementById("chyabcc").href=chyabcc;
-document.getElementById("biltbcc").href=biltbcc;
-document.getElementById("biltocc").href=biltocc;
-document.getElementById("biltpcc").href=biltpcc;
-document.getElementById("ciaamcc").href=ciaamccv;
-document.getElementById("ciaapcc").href=ciaapccv;
-document.getElementById("ciaapbcc").href=ciaapbccv;
-document.getElementById("ciaagcc").href=ciaagccv;
-document.getElementById("ciaaecc").href=ciaaeccv;
+customElements.define("foot-bar", footBar);
 
-
+document.getElementById("amexgcc").href = amexgccv;
+document.getElementById("amexbpcc").href = amexbpccv;
+document.getElementById("amexdelbcc").href = amexdelbccv;
+document.getElementById("amexdelgcc").href = amexdelgccv;
+document.getElementById("amexdelpcc").href = amexdelpccv;
+document.getElementById("amexdelrcc").href = amexdelrccv;
+document.getElementById("amexdelbgcc").href = amexdelbgccv;
+document.getElementById("amexdelbpcc").href = amexdelbpccv;
+document.getElementById("amexdelbrcc").href = amexdelbrccv;
+document.getElementById("amexhilhcc").href = amexhilhccv;
+document.getElementById("amexhilscc").href = amexhilsccv;
+document.getElementById("amexhilacc").href = amexhilaccv;
+document.getElementById("amexhilbcc").href = amexhilbccv;
+document.getElementById("amexmarbecc").href = amexmarbeccv;
+document.getElementById("amexmarbrcc").href = amexmarbrccv;
+document.getElementById("amexmarbucc").href = amexmarbuccv;
+document.getElementById("cmarbucc").href = cmarbuccv;
+document.getElementById("cmarblcc").href = cmarblccv;
+document.getElementById("cmarbncc").href = cmarbnccv;
+document.getElementById("cmarrccc").href = cmarrcccv;
+document.getElementById("cspcc").href = cspccv;
+document.getElementById("cfucc").href = cfucc;
+document.getElementById("cipcc").href = cipcc;
+document.getElementById("cungcc").href = cungcc;
+document.getElementById("cunecc").href = cunecc;
+document.getElementById("cunbcc").href = cunbcc;
+document.getElementById("cunqcc").href = cunqcc;
+document.getElementById("cunccc").href = cunccc;
+document.getElementById("cuncbcc").href = cuncbcc;
+document.getElementById("cihgtcc").href = cihgtcc;
+document.getElementById("cihgpcc").href = cihgpcc;
+document.getElementById("cihgbcc").href = cihgbcc;
+document.getElementById("cihgscc").href = cihgscc;
+document.getElementById("chyahcc").href = chyahcc;
+document.getElementById("chyabcc").href = chyabcc;
+document.getElementById("biltbcc").href = biltbcc;
+document.getElementById("biltocc").href = biltocc;
+document.getElementById("biltpcc").href = biltpcc;
+document.getElementById("ciaamcc").href = ciaamccv;
+document.getElementById("ciaapcc").href = ciaapccv;
+document.getElementById("ciaapbcc").href = ciaapbccv;
+document.getElementById("ciaagcc").href = ciaagccv;
+document.getElementById("ciaaecc").href = ciaaeccv;
