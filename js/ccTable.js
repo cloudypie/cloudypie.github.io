@@ -37,7 +37,7 @@ const tables = {
       "<b>Annual Fee:</b> $0 for the first year, $150 thereafter",
       "<b>Multipliers:</b> 2x Delta, 2x Dining, 2x Groceries, 1x Base",
       "<b>Credits:</b> $100 annual Delta Stays",
-      "<b>Automatic Perks:</b> Takeoff 15, Free Checked Bag, Priority Boarding Group 5",
+      "<b>Automatic Perks:</b> Takeoff 15, 2 Free Checked Bags, Priority Boarding Group 5",
       "<b>Spend Perks:</b> $200 Delta flight credit after $20,000 spend",
     ],
   },
@@ -56,7 +56,7 @@ const tables = {
       "<b>Annual Fee:</b> $0 for the first year, $150 thereafter",
       "<b>Multipliers:</b> 2x US Shipping Providers/US Advertising, 1x Base",
       "<b>Credits:</b> $150 annual Delta Stays",
-      "<b>Automatic Perks:</b> Takeoff 15, Free Checked Bag, Priority Boarding Group 5",
+      "<b>Automatic Perks:</b> Takeoff 15, 2 Free Checked Bags, Priority Boarding Group 5",
       "<b>Spend Perks:</b> $200 Delta flight credit after $20,000 spend",
     ],
   },
@@ -76,7 +76,7 @@ const tables = {
       "<b>Annual Fee:</b> $350",
       "<b>Multipliers:</b> 3x Delta, 3x Hotels, 2x Dining, 2x Groceries, 1x Base",
       "<b>Credits:</b> $150 annual Delta Stays, $10 monthly rideshare, $10 monthly Resy, $120 Global Entry/TSA Precheck",
-      "<b>Automatic Perks:</b> 2,500 MQD, Annual Main Cabin Companion Certificate, Takeoff 15, Free Checked Bag, Zone 5 Boarding, Hertz Five Star Status, Complimentary Upgrade List",
+      "<b>Automatic Perks:</b> 2,500 MQD, Annual Main Cabin Companion Certificate, Takeoff 15, 2 Free Checked Bags, Zone 5 Boarding, Hertz Five Star Status, Complimentary Upgrade List",
       "<b>Spend Perks:</b> 1 MQD per $20 spend",
     ],
   },
@@ -96,7 +96,7 @@ const tables = {
       "<b>Annual Fee:</b> $350",
       "<b>Multipliers:</b> 3x Delta, 1.5x Transit/US Shipping/5k+ purchases, 1x Base",
       "<b>Credits:</b> $200 annual Delta Stays, $10 monthly rideshare, $10 monthly Resy, $120 Global Entry/TSA Precheck",
-      "<b>Automatic Perks:</b> 2,500 MQD, Annual Main Cabin Companion Certificate, Takeoff 15, Free Checked Bag, Zone 5 Boarding, Hertz Five Star Status, Complimentary Upgrade List",
+      "<b>Automatic Perks:</b> 2,500 MQD, Annual Main Cabin Companion Certificate, Takeoff 15, 2 Free Checked Bags, Zone 5 Boarding, Hertz Five Star Status, Complimentary Upgrade List",
       "<b>Spend Perks:</b> 1 MQD per $20 spend",
     ],
   },
@@ -117,7 +117,7 @@ const tables = {
       "<b>Authorized User Fee:</b> $175",
       "<b>Multipliers:</b> 3x Delta, 1x Base",
       "<b>Credits:</b> $200 annual Delta Stays, $10 monthly rideshare, $20 monthly Resy, $120 Global Entry/TSA Precheck",
-      "<b>Automatic Perks:</b> Annual 15 Delta Club visits, Centurion and Escape Lounge access, annual Main Cabin or First Class Companion Certificate, Takeoff 15, Free Checked Bag, Zone 5 Boarding, Hertz President Circle Status, Complimentary Upgrade List",
+      "<b>Automatic Perks:</b> Annual 15 Delta Club visits, Centurion and Escape Lounge access, annual Main Cabin or First Class Companion Certificate, Takeoff 15, 2 Free Checked Bags, Zone 5 Boarding, Hertz President Circle Status, Complimentary Upgrade List",
       "<b>Spend Perks:</b> Unlimited Sky Club visits after $75,000 spend, 1 MQD per $10 spend",
     ],
   },
@@ -137,11 +137,10 @@ const tables = {
       "<b>Authorized User Fee:</b> $175",
       "<b>Multipliers:</b> 3x Delta, 1.5x Transit/US Shipping/US Office Supply Stores, 1x Base",
       "<b>Credits:</b> $250 annual Delta Stays, $10 monthly rideshare, $20 monthly Resy, $120 Global Entry/TSA Precheck",
-      "<b>Automatic Perks:</b> Annual 15 Delta Club visits, Centurion and Escape Lounge access, annual Main Cabin or First Class Companion Certificate, Takeoff 15, Free Checked Bag, Zone 5 Boarding, Hertz President Circle Status, Complimentary Upgrade List",
+      "<b>Automatic Perks:</b> Annual 15 Delta Club visits, Centurion and Escape Lounge access, annual Main Cabin or First Class Companion Certificate, Takeoff 15, 2 Free Checked Bags, Zone 5 Boarding, Hertz President Circle Status, Complimentary Upgrade List",
       "<b>Spend Perks:</b> Unlimited Sky Club visits after $75,000 spend, 1 MQD per $10 spend",
     ],
   },
-
 
   //****************************/
   //          Hilton Cards
@@ -178,7 +177,7 @@ const tables = {
     },
     intro:
       "<b>Welcome Offer:</b> 130,000 points + 1 Free Night Certificate after spending $3,000 in 6 months",
-    descriptions: [ 
+    descriptions: [
       "<b>Annual Fee:</b> $150",
       "<b>Multipliers:</b> 12x Hilton, 6x US Restaurants/US Gas Stations/US Supermarkets, 4x Online Retail, 3x Base",
       "<b>Credits:</b> $50 Hilton each quarter",
@@ -226,7 +225,6 @@ const tables = {
       "<b>Spend Perks:</b> Hilton Diamond Status after $40,000 spend",
     ],
   },
-
 
   //****************************/
   //          United Cards
@@ -351,13 +349,12 @@ const tables = {
     ],
   },
 
-
   //****************************/
   //          IHG Cards
   //****************************/
   18: {
     header: {
-      text: "Chase IHG One Rewards Traveler",
+      text: "Chase IHG One Rewards",
       link: cihgtcc,
     },
     image: {
@@ -368,13 +365,13 @@ const tables = {
       "<b>Welcome Offer:</b> 80,000 points after spending $2,000 in 3 months",
     descriptions: [
       "<b>Annual Fee:</b> $0",
-      "<b>Multipliers:</b> 5x IHG Hotels and Resorts, 3x Dining, Utilities, Select Streaming Services, Gas Stations, 2x Base",
+      "<b>Multipliers:</b> 5x IHG Hotels and Resorts, 3x Dining, Gas Stations, Groceries, 2x Base",
       "<b>Credits:</b> None",
-      "<b>Automatic Perks:</b> IHG One Silver Elite Status, 4th Night Free, 20% Rewards Points Purchase Discount, Early Access to IHG Reward Night Sales",
-      "<b>Spend Perks:</b> 10,000 bonus points after $10,000 spend, IHG One Gold Elite Status after $20,000 spend",
+      "<b>Automatic Perks:</b> IHG One Silver Elite Status, 5 Elite Night Credits, 20% Rewards Points Purchase Discount, Early Access to IHG Reward Night Sales",
+      "<b>Spend Perks:</b> 4th Night Free after $5,000 spend, 10,000 bonus points after $15,000 spend, IHG One Gold Elite Status after $20,000 spend",
     ],
   },
-  
+
   19: {
     header: {
       text: "Chase IHG One Rewards Premier",
@@ -387,14 +384,14 @@ const tables = {
     intro:
       "<b>Welcome Offer:</b> 140,000 points after spending $3,000 in 3 months",
     descriptions: [
-      "<b>Annual Fee:</b> $95",
-      "<b>Multipliers:</b> 10x IHG Hotels and Resorts, 5x Dining, Travel, Gas Stations, 3x Base",
-      "<b>Credits:</b> $120 TSA Pre-check, Global Entry or Nexus",
-      "<b>Automatic Perks:</b> 40,000 IHG Point Anniversary Free Night, IHG One Silver Platinum Status, 4th Night Free, $25 United Travel Bank cash every 6 months, 20% Rewards Points Purchase Discount, Early Access to IHG Reward Night Sales",
-      "<b>Spend Perks:</b> 10,000 bonus points and $100 statement credit after $10,000 spend, IHG One Diamond Elite Status after $40,000 spend",
+      "<b>Annual Fee:</b> $150",
+      "<b>Multipliers:</b> 10x IHG Hotels and Resorts, 5x Dining, Car Rentals, Flights, Groceries,Gas Stations, 3x Base",
+      "<b>Credits:</b> $120 TSA Pre-check, Global Entry or Nexus, $100 back after spending $250 on flights, $25 Food and Beverage credit every quarter",
+      "<b>Automatic Perks:</b> 50,000 IHG Point Anniversary Free Night, IHG One Silver Gold Status, 4th Night Free, 15 Elite Night Credits, $25 United Travel Bank cash every 6 months, 30% Rewards Points Purchase Discount, Early Access to IHG Reward Night Sales",
+      "<b>Spend Perks:</b> 2 Elite Night Credits every $5,000 spend, 5 elite night credits, 15,000 points and IHG One Platinum Elite Status after $15,000 spend, IHG One Diamond Elite Status after $40,000 spend",
     ],
   },
-  
+
   20: {
     header: {
       text: "Chase IHG One Rewards Premier Business",
@@ -405,18 +402,35 @@ const tables = {
       link: cihgbcc,
     },
     intro:
-      "<b>Welcome Offer:</b> 140,000 points after spending $4,000 in 3 months, and 60,000 points after spending $9,000 in 6 months",
+      "<b>Welcome Offer:</b> 150,000 points after spending $4,000 in 3 months",
     descriptions: [
-      "<b>Annual Fee:</b> $95",
-      "<b>Multipliers:</b> 10x IHG Hotels and Resorts, 5x Dining, Social Media and Search Engine Advertising, Office Supply Stores, Gas Stations, 3x Base",
-      "<b>Credits:</b> $120 TSA Pre-check, Global Entry or Nexus",
-      "<b>Automatic Perks:</b> 40,000 IHG Point Anniversary Free Night, IHG One Silver Platinum Status, 4th Night Free, $25 United Travel Bank cash every 6 months, 20% Rewards Points Purchase Discount, Early Access to IHG Reward Night Sales",
-      "<b>Spend Perks:</b> 10,000 bonus points and $100 statement credit after $10,000 spend, IHG One Diamond Elite Status after $40,000 spend",
+      "<b>Annual Fee:</b> $200",
+      "<b>Multipliers:</b> 10x IHG Hotels and Resorts, 5x Dining, Social Media and Search Engine Advertising, Car Rentals, Gas Stations, 3x Base",
+      "<b>Credits:</b> $120 TSA Pre-check, Global Entry or Nexus, $100 back after spending $250 on flights, $100 Expensify, $25 Food and Beverage credit every quarter",
+      "<b>Automatic Perks:</b> 50,000 IHG Point Anniversary Free Night, IHG One Silver Platinum Status, 4th Night Free, 15 Elite Night Credits, $25 United Travel Bank cash every 6 months, 30% Rewards Points Purchase Discount, Early Access to IHG Reward Night Sales",
+      "<b>Spend Perks:</b> 2 Elite Night Credits every $5,000 spend, 20,000 bonus points after $20,000 spend, 5 elite night credits after $25,000 spend, IHG One Diamond Elite Status after $40,000 spend",
     ],
   },
 
-
-
+  39: {
+    header: {
+      text: "Chase IHG One Rewards Premier Select",
+      link: cihgscc,
+    },
+    image: {
+      src: "/assets/CCLogo/Chase_IHG_select.webp",
+      link: cihgscc,
+    },
+    intro:
+      "<b>Welcome Offer:</b> 150,000 points after spending $4,000 in 3 months",
+    descriptions: [
+      "<b>Annual Fee:</b> $350",
+      "<b>Multipliers:</b> 12x IHG Hotels and Resorts, 6x Dining, Travel, 3x Base",
+      "<b>Credits:</b> $120 TSA Pre-check, Global Entry or Nexus",
+      "<b>Automatic Perks:</b> 60,000 IHG Point Anniversary Free Night, IHG One Silver Platinum Status, 4th Night Free, 20 Elite Night Credits, $25 United Travel Bank cash every 6 months, 30% Rewards Points Purchase Discount, Early Access to IHG Reward Night Sales",
+      "<b>Spend Perks:</b> 2 Elite Night Credits every $5,000 spend, 20,000 points and 5 additional Elite Night Credits after $15,000 spend, IHG One Diamond Elite Status after $25,000 spend",
+    ],
+  },
 
   //****************************/
   //         Bilt Cards
@@ -430,8 +444,7 @@ const tables = {
       src: "/assets/CCLogo/Bilt_blue.webp",
       link: biltbcc,
     },
-    intro:
-      "<b>Welcome Offer:</b> $100 Bilt cash upon approval",
+    intro: "<b>Welcome Offer:</b> $100 Bilt cash upon approval",
     descriptions: [
       "<b>Annual Fee:</b> $0",
       "<b>Multipliers:</b> 1x Base, 4% Bilt cash Base",
@@ -440,7 +453,7 @@ const tables = {
       "<b>Spend Perks:</b> None",
     ],
   },
-  
+
   22: {
     header: {
       text: "Bilt Obsidian",
@@ -450,8 +463,7 @@ const tables = {
       src: "/assets/CCLogo/Bilt_obsidian.webp",
       link: biltocc,
     },
-    intro:
-      "<b>Welcome Offer:</b> $200 Bilt cash upon approval",
+    intro: "<b>Welcome Offer:</b> $200 Bilt cash upon approval",
     descriptions: [
       "<b>Annual Fee:</b> $95",
       "<b>Authorized User Fee:</b> $50",
@@ -486,16 +498,15 @@ const tables = {
   //****************************/
   //          Marriott Cards
   //****************************/
-  
+
   24: {
     header: {
-      text: "American Express Marriott Bonvoy"
+      text: "American Express Marriott Bonvoy",
     },
     image: {
-      src: "/assets/CCLogo/Amex_marriott_bonvoy.webp"
+      src: "/assets/CCLogo/Amex_marriott_bonvoy.webp",
     },
-    intro:
-      "Only Available via product change",
+    intro: "Only Available via product change",
     descriptions: [
       "<b>Annual Fee:</b> $99",
       "<b>Multipliers:</b> 6x Marriott, 2x Base",
@@ -522,7 +533,6 @@ const tables = {
       "<b>Spend Perks:</b> 1 50,000 Marriott point free night award after $15,000 spend",
     ],
   },
-
 
   26: {
     header: {
@@ -630,8 +640,7 @@ const tables = {
       src: "/assets/CCLogo/Chase_ritz_carlton.webp",
       link: cmarrcccv,
     },
-    intro:
-      "<b>Only Available via Product Change</b>",
+    intro: "<b>Only Available via Product Change</b>",
     descriptions: [
       "<b>Annual Fee:</b> $450",
       "<b>Multipliers:</b> 6x Marriott, 3x Dining, Car Rentals, Airlines, and 2x Base",
@@ -673,8 +682,7 @@ const tables = {
       src: "/assets/CCLogo/Chase_hyatt_business.webp",
       link: chyabccv,
     },
-    intro:
-      "<b>70,000 bonus points after spending $7,000 in 3 months</b>",
+    intro: "<b>70,000 bonus points after spending $7,000 in 3 months</b>",
     descriptions: [
       "<b>Annual Fee:</b> $199",
       "<b>Multipliers:</b> 4x Hyatt, 2x on top 3 spending categories (Dining, Shipping, Airlines, Transit, Advertising, Car Rental, Gas, Internet, Cable, Phone Services), and 1x Base",
@@ -687,16 +695,15 @@ const tables = {
   //****************************/
   //          American Airline Cards
   //****************************/
-  
+
   34: {
     header: {
-      text: "Citi AAdvantage MileUp"
+      text: "Citi AAdvantage MileUp",
     },
     image: {
-      src: "/assets/CCLogo/Citi_AA_mileup.webp"
+      src: "/assets/CCLogo/Citi_AA_mileup.webp",
     },
-    intro:
-      "15,000 bonus miles after spending $500 in 3 months",
+    intro: "15,000 bonus miles after spending $500 in 3 months",
     descriptions: [
       "<b>Annual Fee:</b> $0",
       "<b>Multipliers:</b> 2x American Airline, Groceries, 1x Base",
@@ -707,13 +714,12 @@ const tables = {
 
   35: {
     header: {
-      text: "Citi AAdvantage Platinum Select"
+      text: "Citi AAdvantage Platinum Select",
     },
     image: {
-      src: "/assets/CCLogo/Citi_AA_platinum_select.webp"
+      src: "/assets/CCLogo/Citi_AA_platinum_select.webp",
     },
-    intro:
-      "50,000 bonus miles after spending $2,500 in 3 months",
+    intro: "50,000 bonus miles after spending $2,500 in 3 months",
     descriptions: [
       "<b>Annual Fee:</b> $0 for the first year and $99 thereafter",
       "<b>Multipliers:</b> 2x American Airline, Restaurants, Gas Stations, 1x Base",
@@ -725,13 +731,12 @@ const tables = {
 
   36: {
     header: {
-      text: "Citi Business AAdvantage Platinum Select"
+      text: "Citi Business AAdvantage Platinum Select",
     },
     image: {
-      src: "/assets/CCLogo/Citi_AA_platinum_select_business.webp"
+      src: "/assets/CCLogo/Citi_AA_platinum_select_business.webp",
     },
-    intro:
-      "75,000 bonus miles after spending $5,000 in 5 months",
+    intro: "75,000 bonus miles after spending $5,000 in 5 months",
     descriptions: [
       "<b>Annual Fee:</b> $0 for the first year and $99 thereafter",
       "<b>Multipliers:</b> 2x American Airline, Car Rentals, Gas Stations, Telecommunications, Cable, Satellite Providers, 1x Base",
@@ -743,13 +748,12 @@ const tables = {
 
   37: {
     header: {
-      text: "Citi AAdvantage Globe"
+      text: "Citi AAdvantage Globe",
     },
     image: {
-      src: "/assets/CCLogo/Citi_AA_globe.webp"
+      src: "/assets/CCLogo/Citi_AA_globe.webp",
     },
-    intro:
-      "60,000 bonus miles after spending $4,000 in 3 months",
+    intro: "60,000 bonus miles after spending $4,000 in 3 months",
     descriptions: [
       "<b>Annual Fee:</b> $350",
       "<b>Multipliers:</b> 6x AAdvantage Hotels, 3x American Airlines, 2x Dining, Ground Transit,  1x Base",
@@ -761,13 +765,12 @@ const tables = {
 
   38: {
     header: {
-      text: "Citi AAdvantage Executive"
+      text: "Citi AAdvantage Executive",
     },
     image: {
-      src: "/assets/CCLogo/Citi_AA_executive.webp"
+      src: "/assets/CCLogo/Citi_AA_executive.webp",
     },
-    intro:
-      "70,000 bonus miles after spending $7,000 in 3 months",
+    intro: "70,000 bonus miles after spending $7,000 in 3 months",
     descriptions: [
       "<b>Annual Fee:</b> $595",
       "<b>Authorized User Fee:</b> $175 for 3, the $175 for each after the first 3",
@@ -779,9 +782,7 @@ const tables = {
   },
 };
 
-
-
-
+// USE 40 FOR NEXT ONE
 
 // function to display the table
 function displayTable(number, container) {
@@ -806,17 +807,17 @@ function displayTable(number, container) {
   html += `<th colspan="2"><a href="${tableData.header.link}" target="_blank">${tableData.header.text}</a></th>`;
   html += "</tr></thead><tbody>";
 
-// First row: linked image with rowspan and intro
-const totalRows = tableData.descriptions.length + 1; // +1 for the intro row
-html += "<tr>";
-html += `<td rowspan="${totalRows}"><a href="${tableData.image.link}" target="_blank"><img src="${tableData.image.src}" alt="Image"></a></td>`;
-html += `<td>${tableData.intro}</td>`;
-html += "</tr>";
+  // First row: linked image with rowspan and intro
+  const totalRows = tableData.descriptions.length + 1; // +1 for the intro row
+  html += "<tr>";
+  html += `<td rowspan="${totalRows}"><a href="${tableData.image.link}" target="_blank"><img src="${tableData.image.src}" alt="Image"></a></td>`;
+  html += `<td>${tableData.intro}</td>`;
+  html += "</tr>";
 
-// Loop through the remaining description rows
-tableData.descriptions.forEach((desc) => {
-  html += `<tr><td>${desc}</td></tr>`;
-});
+  // Loop through the remaining description rows
+  tableData.descriptions.forEach((desc) => {
+    html += `<tr><td>${desc}</td></tr>`;
+  });
 
   html += "</tbody></table>";
   container.innerHTML = html;
