@@ -748,6 +748,7 @@ aside > h2 {
   width: 15.5%;
 }
 
+/* ── Table Colors ── */
 .tier-silver {
   color: #b8c2cc;
 }
@@ -759,6 +760,10 @@ aside > h2 {
 }
 .tier-diamond {
   color: #b200d6;
+}
+
+.tier-UABlue {
+  color: #0033a0;
 }
 
 .benefits-table tbody tr {
