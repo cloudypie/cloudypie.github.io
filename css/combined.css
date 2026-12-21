@@ -733,7 +733,7 @@ aside > h2 {
   font-weight: 600;
   letter-spacing: 0.06em;
   text-transform: uppercase;
-  color: var(--cream);
+  color: #101c35;
   width: 38%;
 }
 
@@ -749,21 +749,8 @@ aside > h2 {
 }
 
 /* ── Table Colors ── */
-.tier-silver {
-  color: #b8c2cc;
-}
-.tier-gold {
-  color: var(--accent-gold);
-}
-.tier-platinum {
-  color: #a8c0d6;
-}
-.tier-diamond {
-  color: #b200d6;
-}
-
-.tier-UABlue {
-  color: #0033a0;
+.tier-header {
+  color: #101c35;
 }
 
 .benefits-table tbody tr {
@@ -1310,12 +1297,15 @@ td:first-child img {
   left: 50%;
   transform: translateX(-50%);
   z-index: 10;
+  width: max-content;
+  max-width: 180px;
   padding: 6px 10px;
   border-radius: var(--r-sm);
   background: var(--black);
   color: var(--cream);
   font: 500 12px/1.4 var(--font-ui);
-  white-space: nowrap;
+  white-space: normal;
+  text-align: center;
   visibility: hidden;
   opacity: 0;
   transition:
