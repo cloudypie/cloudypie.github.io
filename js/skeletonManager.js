@@ -149,11 +149,10 @@ class navBar extends HTMLElement {
 
 customElements.define("nav-bar", navBar);
 
-const sidenav = document.getElementById('sidenav')
+const sidenav = document.getElementById("sidenav");
 
-function toggleSubMenu(button){
-
-  button.nextElementSibling.classList.toggle('show')
+function toggleSubMenu(button) {
+  button.nextElementSibling.classList.toggle("show");
 }
 
 function openNav() {
@@ -177,6 +176,46 @@ window.onclick = function (event) {
   }
 };
 
+(function () {
+  var MARGIN = 8; // gap to keep from the edge, in px
+
+  function position(tip) {
+    var bubble = tip.querySelector(".info-tip-bubble");
+    if (!bubble) return;
+
+    // Reset, then measure where the bubble would sit when centered
+    tip.style.setProperty("--tip-shift", "0px");
+    var rect = bubble.getBoundingClientRect();
+
+    // Stay inside the table's scroll area (if any) and the screen
+    var box = tip.closest(".template-table-scroll");
+    var boxRect = box
+      ? box.getBoundingClientRect()
+      : { left: 0, right: window.innerWidth };
+    var minLeft = Math.max(boxRect.left, 0) + MARGIN;
+    var maxRight = Math.min(boxRect.right, window.innerWidth) - MARGIN;
+
+    var shift = 0;
+    if (rect.left < minLeft) shift = minLeft - rect.left;
+    else if (rect.right > maxRight) shift = maxRight - rect.right;
+
+    tip.style.setProperty("--tip-shift", shift + "px");
+  }
+
+  // Works for every .info-tip, including ones added later
+  ["mouseover", "focusin"].forEach(function (evt) {
+    document.addEventListener(evt, function (e) {
+      var tip = e.target.closest && e.target.closest(".info-tip");
+      if (tip) position(tip);
+    });
+  });
+})();
+
+// Count number of columns in a table
+document.querySelectorAll(".template-table").forEach(function (table) {
+  var cols = table.querySelector("thead tr").children.length;
+  table.style.setProperty("--cols", cols);
+});
 
 // Load the gtag script dynamically
 (function () {
@@ -195,5 +234,3 @@ function gtag() {
 // Configure GA
 gtag("js", new Date());
 gtag("config", "G-EFPT5EJVYB");
-
-
