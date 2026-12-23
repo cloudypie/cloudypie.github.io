@@ -693,7 +693,6 @@ aside > h2 {
   font-size: 14px;
   font-weight: 700;
   letter-spacing: 0.22em;
-
   color: var(--text-muted);
   border-bottom: 1px solid rgba(0, 0, 0, 0.12);
   padding-bottom: 10px;
@@ -701,18 +700,22 @@ aside > h2 {
   margin-bottom: 14px;
 }
 
-.benefits-table-wrap {
+.template-table-wrap {
   margin: 2rem 0;
 }
 
-.benefits-table-scroll {
+.template-table-scroll {
   overflow-x: auto;
   -webkit-overflow-scrolling: touch;
   border-radius: var(--r-sm);
   box-shadow: var(--sh-sm);
 }
 
-.benefits-table {
+.template-table {
+  --cols: 1; /* add this */
+  --first-col: 2; /* column 1 is this many times wider than each other column */
+  --unit: calc(100% / (var(--cols) - 1 + var(--first-col)));
+  table-layout: fixed; /* unsized columns share the leftover space equally */
   width: 100%;
   border-collapse: collapse;
   font-family: var(--font-ui);
@@ -721,7 +724,7 @@ aside > h2 {
   min-width: 620px;
 }
 
-.benefits-table thead tr {
+.template-table thead tr {
   background: var(--black);
 }
 
@@ -734,7 +737,7 @@ aside > h2 {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   color: #101c35;
-  width: 38%;
+  width: calc(var(--unit) * var(--first-col));
 }
 
 .benefits-th-tier {
@@ -745,7 +748,7 @@ aside > h2 {
   font-weight: 700;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  width: 15.5%;
+  width: var(--unit);
 }
 
 /* ── Table Colors ── */
@@ -753,12 +756,12 @@ aside > h2 {
   color: #101c35;
 }
 
-.benefits-table tbody tr {
+.template-table tbody tr {
   border-bottom: 1px solid var(--border-light);
   transition: background 0.15s ease;
 }
 
-.benefits-table tbody tr:hover {
+.template-table tbody tr:hover {
   background: var(--cream-light);
 }
 
@@ -784,7 +787,7 @@ aside > h2 {
   vertical-align: middle;
 }
 
-.benefits-table tbody td:not(.benefits-feature):not(.benefits-section-row td) {
+.template-table tbody td:not(.benefits-feature):not(.benefits-section-row td) {
   text-align: center;
   padding: 11px 10px;
   color: var(--text-body);
@@ -918,7 +921,7 @@ aside > h2 {
 }
 
 @media (max-width: 640px) {
-  .benefits-table {
+  .template-table {
     font-size: 12px;
   }
   .benefits-feature {
@@ -1295,7 +1298,7 @@ td:first-child img {
   position: absolute;
   top: calc(100% + 8px);
   left: 50%;
-  transform: translateX(-50%);
+  transform: translateX(calc(-50% + var(--tip-shift, 0px)));
   z-index: 10;
   width: max-content;
   max-width: 180px;
@@ -1318,7 +1321,7 @@ td:first-child img {
   content: "";
   position: absolute;
   bottom: 100%;
-  left: 50%;
+  left: clamp(10px, calc(50% - var(--tip-shift, 0px)), calc(100% - 10px));
   transform: translateX(-50%);
   border: 5px solid transparent;
   border-bottom-color: var(--black);

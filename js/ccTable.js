@@ -719,28 +719,28 @@ const tables = {
     image: {
       src: "/assets/CCLogo/Citi_AA_platinum_select.webp",
     },
-    intro: "50,000 bonus miles after spending $2,500 in 3 months",
+    intro: "80,000 bonus miles after spending $3,500 in 4 months",
     descriptions: [
-      "<b>Annual Fee:</b> $0 for the first year and $99 thereafter",
-      "<b>Multipliers:</b> 2x American Airline, Restaurants, Gas Stations, 1x Base",
-      "<b>Credits:</b> $100 Inflight Purchases, $30 monthly Turo (up to $240)",
-      "<b>Automatic Perks:</b> 1 Free Checked Bag, Group 5 Boarding, 25% Savings on Inflight Purchases",
-      "<b>Spend Perks:</b> 1 Loyalty Point per dollar spent, $125 AA flight discount after spending $20,000",
+      "<b>Annual Fee:</b> $0 for the first year and $150 thereafter",
+      "<b>Multipliers:</b> 3x AAdvantage Hotels, AAdvantage Car Bookings, 2x American Airline, Restaurants, Rides, Rails, Streaming Services, Gas and EV Charging Stations, 1x Base",
+      "<b>Credits:</b> $100 Inflight Purchases, $30 monthly Turo (up to $240), $120 TSA Precheck/Global Entry",
+      "<b>Automatic Perks:</b> 1 Free Checked Bag, Group 5 Boarding, Walmart+ membership, 25% Savings on Inflight Purchases",
+      "<b>Spend Perks:</b> 1 Loyalty Point per dollar spent, $150 AA flight discount after spending $20,000",
     ],
   },
 
   36: {
     header: {
-      text: "Citi Business AAdvantage Platinum Select",
+      text: "Citi AAdvantage Business",
     },
     image: {
       src: "/assets/CCLogo/Citi_AA_platinum_select_business.webp",
     },
     intro: "75,000 bonus miles after spending $5,000 in 5 months",
     descriptions: [
-      "<b>Annual Fee:</b> $0 for the first year and $99 thereafter",
-      "<b>Multipliers:</b> 2x American Airline, Car Rentals, Gas Stations, Telecommunications, Cable, Satellite Providers, 1x Base",
-      "<b>Credits:</b> $100 Inflight Purchases, $30 monthly Turo (up to $240)",
+      "<b>Annual Fee:</b> $0 for the first year and $150 thereafter",
+      "<b>Multipliers:</b> 3x AAdvantage Hotels, AAdvantage Car Bookings, 2x Selectable Category (between US Shipping, Office Supply Stores, US Advertising), American Airline, Car Rentals, Gas Stations, Telecommunications, Cable, Satellite Providers, 1x Base",
+      "<b>Credits:</b> $100 Inflight Purchases, 25% off Melio, $30 monthly Turo (up to $240), $120 TSA Precheck/Global Entry",
       "<b>Automatic Perks:</b> 1 Free Checked Bag, Group 5 Boarding, 25% Savings on Inflight Purchases",
       "<b>Spend Perks:</b> 1 Loyalty Point per dollar spent, AA Companion Certificate after spending $30,000",
     ],
@@ -774,9 +774,9 @@ const tables = {
     descriptions: [
       "<b>Annual Fee:</b> $595",
       "<b>Authorized User Fee:</b> $175 for 3, the $175 for each after the first 3",
-      "<b>Multipliers:</b> 10x AAdvantage Hotels, AAdvantage Car Rentals, 4x American Airline (up to $150,000/year), 1x Base",
-      "<b>Credits:</b> $120 Avis and Budget, $10 Lyft after 3 rides per month, $10 monthly Grubhub, $120 TSA Precheck/Global Entry",
-      "<b>Automatic Perks:</b> Admiral's Club Membership, 1 Free Checked Bag, 10,000 Loyalty Points after reaching both 50,000 and 90,000 Loyalty Point threshold, Priority Check-in, Group 5 Boarding, 25% Savings on Inflight Purchases",
+      "<b>Multipliers:</b> 12x AAdvantage Hotels, AAdvantage Car Rentals, 4x American Airline (up to $150,000/year), 1x Base",
+      "<b>Credits:</b> $100 In-Kind semiannually, $250 AAdvantage Vacations semiannually, $100 Inflight Purchases, $120 Avis and Budget, $15 Lyft after 3 rides per month, $120 TSA Precheck/Global Entry",
+      "<b>Automatic Perks:</b> Omni Free Night Rewards after 2 night stay at Omni Hotels and Resorts, Omni Hotels & Resorts Champion status, Avis President's Circle Status, Admiral's Club Membership, 1 Free Checked Bag, 10,000 Loyalty Points after reaching 50,000, 90,000, 160,000, and 240,000 Loyalty Point threshold, Priority Check-in, Group 5 Boarding",
       "<b>Spend Perks:</b> 1 Loyalty Point per dollar spent.",
     ],
   },
