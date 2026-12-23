@@ -217,6 +217,39 @@ document.querySelectorAll(".template-table").forEach(function (table) {
   table.style.setProperty("--cols", cols);
 });
 
+// Tabs in table code
+document.addEventListener("DOMContentLoaded", function () {
+  document.querySelectorAll(".tabbed-table").forEach(function (group) {
+    var tabs = Array.from(group.querySelectorAll(".tab-btn"));
+
+    function select(tab) {
+      tabs.forEach(function (t) {
+        var active = t === tab;
+        t.setAttribute("aria-selected", active);
+        t.tabIndex = active ? 0 : -1;
+        document.getElementById(t.getAttribute("aria-controls")).hidden =
+          !active;
+      });
+    }
+
+    tabs.forEach(function (tab, i) {
+      tab.addEventListener("click", function () {
+        select(tab);
+      });
+
+      // left / right arrow keys move between tabs
+      tab.addEventListener("keydown", function (e) {
+        var next =
+          e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : null;
+        if (next === null) return;
+        var target = tabs[(next + tabs.length) % tabs.length];
+        target.focus();
+        select(target);
+      });
+    });
+  });
+});
+
 // Load the gtag script dynamically
 (function () {
   var gtagScript = document.createElement("script");
